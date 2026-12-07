@@ -12,6 +12,8 @@ In my spare time I dig into **reverse engineering**, Windows internals and compu
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 ![Coroutines](https://img.shields.io/badge/Coroutines-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Dagger 2](https://img.shields.io/badge/Dagger%202-2C8EBB?style=flat-square&logo=google&logoColor=white)
+![Retrofit](https://img.shields.io/badge/Retrofit-48B983?style=flat-square&logo=square&logoColor=white)
 ![RxJava](https://img.shields.io/badge/RxJava-B7178C?style=flat-square&logo=reactivex&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
@@ -36,14 +38,3 @@ In my spare time I dig into **reverse engineering**, Windows internals and compu
 * **Network:** Retrofit, OkHttp
 * **UI:** Jetpack Compose, XML views, Navigation, ViewBinding / DataBinding
 * **Other:** Android Jetpack, Firebase, Bluetooth, unit testing, code review
-
-#### Beyond Android
-
-Reverse engineering, Windows internals and game security · computer vision with Python, OpenCV and C · custom microcontroller firmware.
-
----
-
-**Education:** Master's in Software Engineering, Zaporizhzhia National Technical University
-**Languages:** Ukrainian (native) · Russian (fluent) · English (intermediate)
-
-**Contact:** [Telegram @ambiexc](https://t.me/ambiexc) · [ambi.ws.studio@gmail.com](mailto:ambi.ws.studio@gmail.com)
