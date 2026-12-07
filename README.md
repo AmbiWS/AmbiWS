@@ -24,16 +24,14 @@ In my spare time I dig into **reverse engineering**, Windows internals and compu
 
 #### Android stack
 
-| | |
-|---|---|
-| **Languages** | Kotlin, Java |
-| **Architecture** | Clean Architecture, MVVM, MVI, MVP |
-| **Async** | Kotlin Coroutines & Flow, RxJava |
-| **DI** | Dagger 2, Koin |
-| **Data** | Room, Realm, SQL |
-| **Network** | Retrofit, OkHttp |
-| **UI** | Jetpack Compose, XML views, Navigation, ViewBinding / DataBinding |
-| **Other** | Android Jetpack, Firebase, Bluetooth, unit testing, code review |
+* **Languages:** Kotlin, Java
+* **Architecture:** Clean Architecture, MVVM, MVI, MVP
+* **Async:** Kotlin Coroutines & Flow, RxJava
+* **DI:** Dagger 2, Koin
+* **Data:** Room, Realm, SQL
+* **Network:** Retrofit, OkHttp
+* **UI:** Jetpack Compose, XML views, Navigation, ViewBinding / DataBinding
+* **Other:** Android Jetpack, Firebase, Bluetooth, unit testing, code review
 
 #### Beyond Android
 
