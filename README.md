@@ -21,10 +21,9 @@ In my spare time I dig into **reverse engineering**, Windows internals and compu
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly%20x86%2Fx64-0071C5?style=flat-square&logo=intel&logoColor=white)
+![Reverse Engineering](https://img.shields.io/badge/Reverse%20Engineering-4B0082?style=flat-square)
+![Windows Internals](https://img.shields.io/badge/Windows%20Internals-0078D6?style=flat-square)
 
 ---
 
